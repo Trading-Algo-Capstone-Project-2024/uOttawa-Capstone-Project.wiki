@@ -1,0 +1,1 @@
+Below you will find some of the information we discussed in our meetings
