@@ -12,8 +12,22 @@ At the time of writing this, the 2 machine learning models used are currently ba
 
 We have currently no plans to adapt our code to make use of APUs/TPUs/NPUs and the like
 
-Package & Version
-----------------------------------
+We currently do not support the web scraping / scanning of index funds. This will be addressed at a later date.
+
+## How to use
+1. Lets firstly determine a stock that we are interested in learning about (no index stocks at the time of writing this). E.G. AAPL
+2. Please Visit "uOttawa-Capstone-Project/Web Scrapper/markets_insider_scraper.py"
+3. Within this document, scroll to the bottom and change the line 66 from "scrape('INTC', 3)" to "scrape('AAPL', 3)"
+4.  What we've done here is change the stock we are scraping from Intel to Apple, but only 3 pages of the latest news headlines.
+5. We now need to change the number of pages we want to scrape - when we were testing our models we liked to have around 3 years of news. For apple, that is somewhere around the 170 pages mark. Lets change line 66 to "scrape('AAPL', 170)".
+6. After executing the code, this should take 30m-1hr depending on CPU, we should now have a .csv file generated called "AAPLsentiment.csv" which includes all of the headlines within the 170 pages scraped and a sentiment score attached to each and all of them.
+7. We now need to head over to the Machine Learning Portion of the codebase - 'uOttawa-Capstone-Project/MachineLearning/Financial Data/ - If there is no file currently available, we need to create a folder named AAPL (the ticker we have chosen).
+8. We then move the generated AAPLsenimtent.csv file into the 'uOttawa-Capstone-Project/MachineLearning/Financial Data/AAPL' folder we just created and change the name of the moved file to AAPLSentData.csv - this was simply to not accidentally overwrite/delete our previous data from other web scraping commands. Down the road we wish to complete this section and make it auto append new information at the right date.
+9. We now move to 'uOttawa-Capstone-Project/MachineLearning/infoUpdaterV1.py
+
+
+
+## Package & Version
 * beautifulsoup4          4.12.3
 * Bottleneck              1.3.7
 * Brotli                  1.0.9
