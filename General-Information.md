@@ -1,6 +1,3 @@
-# General Information
-
-
 We recommend using an Anaconda Environment (or comparable) to setup the packages and ensure that you will only be using the needed information.
 At the bottom of this document you will find a list of packages we have pip installed to run our project.
 
