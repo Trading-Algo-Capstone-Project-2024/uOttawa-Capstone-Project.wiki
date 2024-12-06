@@ -34,7 +34,7 @@ We currently do not support the web scraping / scanning of index funds. This wil
 - Machine Learning development and testing  -  +100h
 - Hyperparameter testing and automation  - +20h
 - Graphical Representation  -  +10h
-- IBKR Link (iced atm)  -  +2h
+- IBKR Link (iced atm)  -  +5h
 
 ### Jean-Gabriel de Montigny
 - Web scraper
