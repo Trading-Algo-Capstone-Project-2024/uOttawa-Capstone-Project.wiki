@@ -29,19 +29,6 @@ We currently do not support the web scraping / scanning of index funds. This wil
 12. Once we have tested the combinations we wanted and received the best combination for RMSE, we can then visit 'uOttawa-Capstone-Project/MachineLearning/Visualization.py', enter that combination into the lines 59 to 66 and generate a graphical representation.
 > I am aware that sometimes we are unable to reproduce the exact same RMSE, I will be working to fix this
 
-## Contributions
-### Nicholas Turbide 
-- Machine Learning development and testing  -  +100h
-- Hyperparameter testing and automation  - +20h
-- Graphical Representation  -  +10h
-- IBKR Link (iced atm)  -  +5h
-
-### Jean-Gabriel de Montigny
-- Web scraper
-- sentiment score analysis
-- portfolio management 
-
-
 ## Package & Version
 * beautifulsoup4          4.12.3
 * Bottleneck              1.3.7
